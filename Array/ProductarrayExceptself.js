@@ -15,7 +15,6 @@
 
 // function productExceptSelf(nums) {
 //   let result = [];
-
 //   // Left product
 //   let left = 1;
 

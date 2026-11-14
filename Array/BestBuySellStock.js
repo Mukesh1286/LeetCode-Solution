@@ -36,29 +36,29 @@
 // 6	4	1	4−1=34-1=3
 
 			
-// function maxProfit(prices) {
-//   let minPrice = Infinity;
-//   let maxProfit = 0;
+function maxProfit(prices) {
+  let minPrice = Infinity;
+  let maxProfit = 0;
 
-//   for (let price of prices) {
-//     // Find cheapest buying price
-//     if (price < minPrice) {
-//       minPrice = price;
-//     }
+  for (let price of prices) {
+    // Find cheapest buying price
+    if (price < minPrice) {
+      minPrice = price;
+    }
 
-//     // Calculate today's profit
-//     let profit = price - minPrice;
+    // Calculate today's profit
+    let profit = price - minPrice;
 
-//     // Keep the maximum profit
-//     if (profit > maxProfit) {
-//       maxProfit = profit;
-//     }
-//   }
+    // Keep the maximum profit
+    if (profit > maxProfit) {
+      maxProfit = profit;
+    }
+  }
 
-//   return maxProfit;
-// }
+  return maxProfit;
+}
 
-// console.log(maxProfit([7, 1, 5, 3, 6, 4]));
+console.log(maxProfit([7, 1, 5, 3, 6, 4]));
 
 
 
