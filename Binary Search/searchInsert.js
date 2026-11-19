@@ -50,7 +50,7 @@ function searchInsert(nums, target) {
         // left = 0, right = 3
         // mid = Math.floor((0 + 3) / 2)
         // mid = 1
-        // nums[mid] = 3
+        // nums[mid] = 3i
 
         // Step 4: If target is found
         if (nums[mid] === target) {

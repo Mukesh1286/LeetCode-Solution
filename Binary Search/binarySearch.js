@@ -36,7 +36,8 @@
 
 
 
-
+let arr = [2, 4, 6, 8, 10, 12, 14];
+let target = 10;
 
 function binarySearch(arr, target) {
 
@@ -52,7 +53,7 @@ function binarySearch(arr, target) {
 
         // Example: First iteration
         // left = 0, right = 6
-        // mid = Math.floor((0 + 6) / 2) = 3
+        // mid = Math.floor((0 + 6) / 2) = 3 position
         // arr[3] = 8
 
         // Check if middle element equals target
@@ -96,12 +97,12 @@ function binarySearch(arr, target) {
 // Example 1
 // -------------------------------
 
-let arr = [2, 4, 6, 8, 10, 12, 14];
-let target = 10;
+// let arr = [2, 4, 6, 8, 10, 12, 14];
+// let target = 10;
 
-let result = binarySearch(arr, target);
+// let result = binarySearch(arr, target);
 
-console.log("Target index:", result);
+// console.log("Target index:", result);
 
 // OUTPUT: Target index: 4
 
