@@ -43,14 +43,14 @@ function missingNumber(nums) {
     let expectedSum = n * (n + 1) / 2;
 
     // Calculate the actual sum of array elements
-    let actualSum = 0;
+    let Sum = 0;
 
     for (let i = 0; i < nums.length; i++) {
-        actualSum += nums[i];
+        Sum = Sum + nums[i];
     }
 
     // The difference is the missing number
-    let missing = expectedSum - actualSum;
+    let missing = expectedSum - Sum;
 
     return missing;
 }

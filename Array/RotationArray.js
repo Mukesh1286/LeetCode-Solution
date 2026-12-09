@@ -130,27 +130,32 @@ console.log(rotateArray(nums, k));
 // let nums = [1, 2, 3, 4, 5, 6, 7]
 // let  k = 3
 
-// function rotateArray(nums, k){
+// Answer:
+// [5, 6, 7, 1, 2, 3, 4]
 
-//     let len = nums.length;
-//     k = k % len;
+function rotateArray(nums, k){
 
-//     if(k===0)
-//         return nums;
+    let len = nums.length;
+    k = k % len;
 
-//     let arr = nums.slice(len - k);
+    if(k===0)
+        return nums;
 
 
-//     for(let i=len-1; i>=k; i--){
-//         nums[i] = nums[i-k];
 
-//     }
+    let arr = nums.slice(len - k);   //  7-3=4
 
-//     for(let i=0; i<k; i++){
-//         nums[i] = arr[i];
-//     }
 
-//     return nums;
-// }
+    for(let i=len-1; i>=k; i--){   // ---- find to k=3 -------
+        nums[i] = nums[i-k];
 
-// console.log(rotateArray(nums, k))
+    }
+
+    for(let i=0; i<k; i++){  // run upto k=3
+        nums[i] = arr[i];   // assign here
+    }
+
+    return nums;
+}
+
+console.log(rotateArray(nums, k))

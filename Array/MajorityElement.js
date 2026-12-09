@@ -51,7 +51,7 @@ console.log(majorityElement([2, 2, 1, 1, 1, 2, 2]));
 // │      ↓                  │
 // │ new candidate           │
 // │                         │
-// │ ⭐ Answer = candidate    │
+// │ ⭐ Answer = candidate   │
 // │                         │
 // │ Time  → O(n)            │
 // │ Space → O(1)            │

@@ -14,7 +14,62 @@
 
 // 49
 
+//                  CONTAINER WITH MOST WATER
 
+// Height
+//   8 |     L                       R
+//   7 |     |                       |       |
+//   6 |     |   |                   |       |
+//   5 |     |   |       |           |       |
+//   4 |     |   |       |   |       |       |
+//   3 |     |   |       |   |       |   |   |
+//   2 |     |   |   |   |   |       |   |   |
+//   1 | |   |   |   |   |   |       |   |   |
+//     +---------------------------------------
+//       0   1   2   3   4   5   6   7   8
+
+//     [1,  8,  6,  2,  5,  4,  8,  3,  7]
+
+//     Left = index 0
+//     Right = index 8
+
+//     Width  = 8 - 0 = 8
+//     Height = min(1, 7) = 1
+
+//     Area = 8 * 1 = 8
+
+
+
+    //           START
+    //             |
+    //             v
+    //     left = 0
+    //     right = n - 1
+    //             |
+    //             v
+    //     Calculate Area
+    //             |
+    //             v
+    //     Update maxWater
+    //             |
+    //             v
+    //   height[left] < height[right]?
+    //          /       \
+    //        YES        NO
+    //         |          |
+    //         v          v
+    //     left++       right--
+    //         |          |
+    //         +----+-----+
+    //              |
+    //              v
+    //       left < right?
+    //          /     \
+    //        YES      NO
+    //         |        |
+    //      Repeat      v
+    //                RETURN
+    //               maxWater
 
 function maxArea(height) {
 
@@ -27,8 +82,7 @@ function maxArea(height) {
 
     // Store the maximum water found
     let maxWater = 0;
-
-
+0
     // Continue until both pointers meet
     while (left < right) {
 
@@ -52,10 +106,7 @@ function maxArea(height) {
         // Water can only rise up to
         // the height of the SMALLER wall.
 
-        let currentHeight = Math.min(
-            height[left],
-            height[right]
-        );
+        let currentHeight = Math.min( height[left],  height[right] );
 
 
         // --------------------------------

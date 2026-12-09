@@ -38,7 +38,7 @@
 //             if (height[left] >= leftMax) {
 //                 leftMax = height[left];
 //             } else {
-//                 water += leftMax - height[left];
+//                 water = water + leftMax - height[left];
 //             }
 
 //             left++;
@@ -48,7 +48,7 @@
 //             if (height[right] >= rightMax) {
 //                 rightMax = height[right];
 //             } else {
-//                 water += rightMax - height[right];
+//                 water = water + rightMax - height[right];
 //             }
 
 //             right--;
