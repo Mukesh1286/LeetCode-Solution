@@ -73,7 +73,7 @@ function twoSum(nums, target) {
 
         // Store current number and its index
         //
-        // Example:
+        // Example:4
         // map.set(2, 0)
         // Means number 2 is at index 0
         map.set(nums[i], i);

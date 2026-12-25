@@ -18,7 +18,7 @@ function plusOne(digits){
         digits[i] = 0;
     }
     
-    digits.unshift(1);
+    digits.unshift(1);1
 
     return digits;
 

@@ -52,6 +52,7 @@ function searchInsert(nums, target) {
         // mid = 1
         // nums[mid] = 3i
 
+          
         // Step 4: If target is found
         if (nums[mid] === target) {
 

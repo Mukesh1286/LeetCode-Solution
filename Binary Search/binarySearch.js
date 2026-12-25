@@ -42,7 +42,7 @@ let target = 10;
 function binarySearch(arr, target) {
 
     // Initial values
-    let left = 0;                  // First index = 0
+    let left = 0;         []         // First index = 0
     let right = arr.length - 1;    // Last index = 6
 
     // Repeat until left crosses right
